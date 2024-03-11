@@ -1,0 +1,2 @@
+- maybe some links to some heavier assets served elsewhere?
+- or maybe a more elaborate how-to?
